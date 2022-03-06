@@ -7,7 +7,7 @@
 <tr>
 <td>Kazi Mir Md. Mosharof Hossen</td>
 <td>151 0782 042</td>
-<td>@northsouth.edu</td>
+<td>mosharof.hossen@northsouth.edu</td>
 </tr>
 <tr>
 <td>Md. Zahidul Islam</td>
