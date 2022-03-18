@@ -5,3 +5,4 @@ Link: <a href="https://phpdox.net/getting-started.html">Download</a></p>
 <p>Using phpDox:<br/>
 Here are few information that will help to understand about the usage of "phpDox" documentation tool. (link given):<br/>
 Link: <a href="https://phpdox.net/documentation.html">Using phpDox</p>
+<p>Source Code Documentation Example:<br/>
