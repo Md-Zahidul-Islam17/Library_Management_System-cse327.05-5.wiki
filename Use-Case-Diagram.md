@@ -1,1 +1,1 @@
-![Use Case Diagram](https://github.com/Md-Zahidul-Islam17/Library_Management_System-cse327.05-5/blob/main/wiki_images/Use%20Case%20Diagram.jpg)
+![](https://github.com/Md-Zahidul-Islam17/Library_Management_System-cse327.05-5/blob/main/wiki_images/use_case_diagram.jpg)
