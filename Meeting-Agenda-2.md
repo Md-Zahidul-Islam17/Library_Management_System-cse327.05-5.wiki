@@ -15,6 +15,6 @@
 <ul>
 <li>Allocate one team member to check coding standards. He should come up with at-least 2 coding standards</li>
 <li>Allocate two team members to check documentation tools.They should come up with at-least 1/2 tools (with brief summary of the usage, advantages and disadvantages) for source code-level documentation</li>
-<li>Allocate one team member for use case diagram</li>
+<li>Allocate two team members for use case diagram</li>
 <li>Allocate one team member for UI design</li>
 </ul>
