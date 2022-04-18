@@ -86,3 +86,18 @@ Pre condition
 Post condition
 <li>Successfully deleted book</li>
 </ul></p>
+
+<h2>Scenario 07</h2>
+<p>Title: Issue Books <br/>
+Actor: Librarian<br/>
+Description: <br/>
+Only member can issue books.<p/></br>
+<p>Exception:
+<ul>
+<li>Internet connection error</li>
+Pre condition
+<li>To issue a book, book name, author name and student ID is required.</li>
+Post condition
+<li>Book found</li>
+<li>Book not available</li>
+</ul></p>
