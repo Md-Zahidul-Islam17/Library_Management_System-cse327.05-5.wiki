@@ -1,4 +1,4 @@
-<p>Date/Location: 18-April-2022, Slack</p>
+<p>Date/Location: 10-April-2022, Slack</p>
 <p>Information Updates/Reminders:</p>
 <ul>
 <li>We are going to implement code for the functions</li>
