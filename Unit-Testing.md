@@ -1,5 +1,5 @@
 <h2>Overview</h2>
-<p>Phpunit is a popular unit testing tool for php, which supports automation of testing.</p>
+<p>Phpunit is a popular unit testing tool for php, which supports automation of testing. PhpUnit has a lot of features including testing assertions, exceptions, dependencies or outputs. The tool is used to run tests of a class.</p>
 
 <h2>Usage</h2>
 <h3>Test Class</h3>
